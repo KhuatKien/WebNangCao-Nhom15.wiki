@@ -9,7 +9,7 @@ Why ? What ? How ?
 2. Sơ đồ chi tiết (Behavioral Diagram) (sequence diagram, activity diagram...)
 
 # Database:
-(6 bước)
+![DB Img](https://github.com/KhuatKien/WebNangCao-Nhom15/blob/main/Project_BookingHotel/DB%20Img/db-bookinghotel.png?raw=true)
 
 # Analysis
 Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
