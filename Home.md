@@ -1,10 +1,10 @@
 Nhóm Nội dung: Xây dựng workportfolia
 
-Introduction:
+# Introduction:
 Why ? What ? How ?
 
-UML project
-Sơ đồ cấu trúc (Structural Diagram)
+# UML project
+## Sơ đồ cấu trúc (Structural Diagram)
 
 Sơ đồ chi tiết (Behavioral Diagram) (sequence diagram, activity diagram...)
 
