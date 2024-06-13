@@ -9,7 +9,7 @@ Why ? What ? How ?
 2. Sơ đồ chi tiết (Behavioral Diagram) (sequence diagram, activity diagram...)
 
 # Database:
-![image](https://github.com/KhuatKien/WebNangCao-Nhom15/assets/91423106/d1706b92-0094-4987-a3f0-d8e217525faf)
+![image](https://github.com/KhuatKien/WebNangCao-Nhom15/assets/91423106/12c29e9e-eee2-42a2-859f-18c9dbf3e828)
 
 
 # Analysis
