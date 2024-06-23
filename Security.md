@@ -20,6 +20,7 @@ $request->validate([
     'email' => 'required|email',
     'password' => 'required|min:8',
 ]);
+```
 
 ## SQL Injection
 ### Use Prepared Statements
@@ -28,6 +29,7 @@ Always use prepared statements or ORM (Object-Relational Mapping) methods to int
 ```php
 // Using Laravel's Eloquent ORM
 $user = User::where('email', $email)->first();
+```
 
 ## Cross-Site Scripting (XSS)
 ### Escape Output
@@ -35,6 +37,7 @@ Escape all output to prevent XSS attacks. Use Blade's double curly braces {{ }} 
 
 ```html
 <p>{{ $user->name }}</p>
+```
 
 ## Cross-Site Request Forgery (CSRF)
 ### Enable CSRF Protection
@@ -45,6 +48,7 @@ Laravel includes CSRF protection by default. Ensure your forms include the CSRF 
     @csrf
     <!-- form fields -->
 </form>
+```
 
 ## Authentication
 ### Use Secure Password Storage
@@ -54,6 +58,7 @@ Always hash passwords before storing them in the database. Laravel uses Bcrypt b
 use Illuminate\Support\Facades\Hash;
 
 $user->password = Hash::make($password);
+```
 
 ### Implement Multi-Factor Authentication (MFA)
 Add an extra layer of security by implementing MFA, requiring users to provide additional verification.
@@ -64,6 +69,7 @@ Define and enforce user permissions using Laravel's authorization features.
 
 ```php
 $this->authorize('update', $post);
+```
 
 ## Secure Communication
 ### Use HTTPS
@@ -74,6 +80,7 @@ Set secure flags on cookies to prevent them from being accessed via JavaScript.
 
 ```php
 $cookie = cookie('name', 'value', $minutes, null, null, true, true);
+```
 
 ## Error Handling
 ### Do Not Expose Sensitive Information
@@ -83,6 +90,7 @@ Never display detailed error messages to users. Use custom error pages and log e
 if (app()->environment('production')) {
     URL::forceScheme('https');
 }
+```
 
 ## Session Management
 ### Secure Sessions
@@ -90,6 +98,7 @@ Ensure session data is stored securely and session IDs are protected.
 
 ```env
 SESSION_SECURE_COOKIE=true
+```
 
 ## File Uploads
 ### Validate and Sanitize File Uploads
@@ -99,6 +108,7 @@ Always validate and sanitize files before storing them.
 $request->validate([
     'file' => 'required|mimes:jpg,png,jpeg|max:2048',
 ]);
+```
 
 ### Store Files Securely
 Store uploaded files in non-public directories and generate unique file names.
@@ -109,6 +119,7 @@ Keep logs of security-related events for auditing and troubleshooting purposes.
 
 ```php
 Log::info('User login attempt', ['user_id' => $user->id]);
+```
 
 ### Monitor for Suspicious Activity
 Use monitoring tools to detect and respond to suspicious activities.
